@@ -48,7 +48,7 @@
 ### 🔊 P3 — Benchmarking Quantum Classifiers for Sonar-Based Mine Detection
 - **Conference:** GCON'26, **IIT Guwahati**
 - **Role:** Author & IEEE Peer Reviewer
-- Investigated the performance of quantum variational classifiers versus classical SVMs and neural networks on sonar datasets for underwater mine detection, contributing to applied quantum ML research.
+- Investigated and compared the performance of three different  quantum machine learning algorithms  on sonar datasets for underwater mine detection, contributing to applied quantum ML research.
 - Also served as an **IEEE Peer Reviewer** at GCON'26 (IIT Guwahati), evaluating submitted research papers for the conference.
 
 ---
