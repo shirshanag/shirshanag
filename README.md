@@ -184,7 +184,7 @@ Tools Used:
 
 ### Languages
 
-Python • C++ • JavaScript • Bash • HTML • CSS
+Python • Java • JavaScript • Bash • HTML • CSS
 
 ### AI & Data Science
 
@@ -194,9 +194,9 @@ Scikit-Learn • Pandas • NumPy • TensorFlow • PyTorch • OpenCV
 
 Qiskit • Quantum Circuits • Quantum Algorithms
 
-### Development
+### Development and Databases
 
-Git • GitHub • Linux • Django • MongoDB • Arduino
+Git • GitHub • Linux • Django • MySql • FastAPI
 
 ---
 
