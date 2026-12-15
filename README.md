@@ -1,11 +1,9 @@
 # ⚽ Hi, I'm Shirsha Nag
 
-### Football Enthusiast • Quantum Explorer • AI/ML Developer • Tech Lover
+### AI/ML Engineer • MLOps Enthusiast • Cloud Developer • Researcher
 
 <p align="center">
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=28&pause=1000&color=00BFFF&center=true&vCenter=true&width=850&lines=Shirsha+Nag;Football+%7C+AI%2FML+%7C+Quantum+Computing;Applied+Data+Science+Student;Researcher+and+Builder;Always+Learning+Something+New" alt="Typing SVG" />
-</h1>
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=27&pause=1000&color=00BFFF&center=true&vCenter=true&width=900&lines=Shirsha+Nag;AI+%7C+Machine+Learning+%7C+Cloud;Building+Production-Ready+AI+Systems;Exploring+MLOps+%26+Applied+GenAI;Researcher+%7C+Developer+%7C+Builder" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -16,197 +14,238 @@
 
 ## ⚡ About Me
 
-🎓 B.Tech CSE (IoT & Cybersecurity) Student
+🎓 B.Tech CSE (IoT & Cybersecurity) Student at Future Institute of Technology.
 
-⚽ Passionate Football Fan who enjoys strategy, teamwork, and competition both on the field and in technology.
+🤖 Interested in building intelligent systems at the intersection of Artificial Intelligence, Machine Learning, and Cloud Computing.
 
-🚀 Tech enthusiast exploring the intersection of:
+🚀 Currently focused on:
 
-* Artificial Intelligence & Machine Learning
-* Quantum Computing & Quantum Machine Learning
-* Computer Vision
-* Healthcare AI
-* Data Science
-* Intelligent Systems
+- Artificial Intelligence & Machine Learning
+- Machine Learning Engineering (MLE)
+- MLOps & Model Lifecycle Management
+- Cloud Computing & AWS
+- Generative AI & Agentic AI
+- Retrieval-Augmented Generation (RAG)
+- Backend Engineering & REST APIs
 
-🔬 Research-focused developer building innovative solutions that combine science, AI, and emerging technologies.
+🔬 Research-oriented developer interested in translating machine learning research into practical, scalable applications.
+
+💡 I enjoy working across the complete ML lifecycle — from data processing and experimentation to API development, containerization, and deployment.
+
+---
+
+## 💼 Experience
+
+### 🤖 AI Intern — 1M1B (One Million for One Billion)
+
+- Gained practical exposure to applied AI and technology-driven problem solving.
+- Worked in an internship environment focused on developing practical technology solutions.
+- Explored AI applications and their real-world implementation.
+
+---
+
+## 🎓 Programs & Academic Experience
+
+### University of Tokyo — Matsuo-Iwasawa Laboratory
+
+**GCI World 2026 | Data Science & AI Scholar**
+
+- Selected for the Global Consumer Intelligence (GCI) World 2026 program.
+- Explored Data Science, Artificial Intelligence, and Machine Learning concepts.
+- Worked with Python-based data analysis, statistical methods, and machine learning workflows.
+- Developed practical skills through structured assignments and project-based learning.
+
+**Focus Areas:** `Python` `Data Science` `Machine Learning` `Statistical Analysis` `Data Visualization`
 
 ---
 
 ## 📄 Research Experience
 
 ### 🧬 P1 — Quantum Computing and Molecular Stability: A New Frontier in Drug Discovery
+
 - **Conference:** National Conference on Recent Trends in Science and Technology **(NCRTST'25)**, India, 2025
 - **Role:** Research Paper Presenter
 - Explored the application of quantum computing to simulate molecular stability, proposing a novel approach to accelerate drug discovery pipelines using quantum circuits.
 - 🔗 [View on ResearchGate](https://www.researchgate.net/publication/394727276_Quantum_Computing_and_Molecular_Stability_A_new_Frontier_in_Drug_Discovery)
 
 ### 🏠 P2 — House Price Prediction in Boston: A Comparative Study of Classical and Quantum Machine Learning Approaches
+
 - **Venue:** IIT Dhanbad
 - Benchmarked classical regression models against quantum kernel-based approaches (Qiskit) on the Boston housing dataset, analyzing accuracy, convergence, and computational trade-offs.
 
 ### 🔊 P3 — Benchmarking Quantum Classifiers for Sonar-Based Mine Detection
+
 - **Conference:** GCON'26, **IIT Guwahati**
 - **Role:** Author & IEEE Peer Reviewer
-- Investigated and compared the performance of three different  quantum machine learning algorithms  on sonar datasets for underwater mine detection, contributing to applied quantum ML research.
+- Investigated and compared the performance of three different quantum machine learning algorithms on sonar datasets for underwater mine detection, contributing to applied quantum ML research.
 - Also served as an **IEEE Peer Reviewer** at GCON'26 (IIT Guwahati), evaluating submitted research papers for the conference.
-
----
-
-## 📚 Current Learning Journey
-
-* Quantum Computing with Qiskit
-* Quantum Machine Learning
-* Computer Vision & Deep Learning
-* Linux & Cybersecurity
-* Advanced Data Science
-* Research Methodology
-
----
-
-## 🎓 Data Science Experience
-
-### WorldQuant University – Applied Data Science Lab
-
-Completed multiple end-to-end Data Science projects involving:
-
-📊 Data Cleaning & Wrangling
-
-📈 Exploratory Data Analysis (EDA)
-
-🤖 Machine Learning Model Development
-
-📉 Time Series Analysis
-
-🏠 Real Estate Price Prediction
-
-🌍 Air Quality Forecasting
-
-📋 Model Evaluation using RMSE, Correlation Analysis, ACF & PACF
-
-Tools Used:
-
-`Python` • `Pandas` • `NumPy` • `Scikit-Learn` • `Matplotlib` • `Plotly`
-
----
-
-## 🔬 Research Interests
-
-* Quantum Computing
-* Quantum Chemistry
-* Quantum Machine Learning
-* Healthcare AI
-* Medical Imaging
-* Explainable AI (XAI)
-* Computer Vision
-* Intelligent Systems
 
 ---
 
 ## 🚀 Featured Projects
 
-### ⚛️ Quantum Projects
+### 🤖 AI & Machine Learning Engineering
 
-* Quantum Molecular Stability Calculator
-* Quantum Ovarian Morphology Simulator
-* Quantum Regression using Qiskit
-* PCOS Clinical Analysis & Prediction System
-* Quantum vs Classical Machine Learning Performance Analysis
+#### 1. Spam Classification — End-to-End MLOps Pipeline
 
-### 🤖 AI & Machine Learning
+- Developed an end-to-end machine learning pipeline for spam classification.
+- Implemented modular pipeline stages for data ingestion, preprocessing, feature engineering, training, and evaluation.
+- Integrated DVC for data and pipeline versioning.
+- Configured AWS S3 as remote storage for datasets and artifacts.
+- Used DVCLive for experiment and metric tracking.
+- Achieved 92.6% accuracy, 86.3% precision, and 0.89 ROC-AUC.
 
-* Netflix Recommendation System
-* Diabetes Prediction Models
-* Customer Segmentation
-* Bankruptcy Prediction
-* Earthquake Damage Classification
-* Alzheimer Classification
-* Mistral Mind
+**Technologies:** `Python` `Scikit-Learn` `DVC` `AWS S3` `DVCLive`
 
-### 👁️ Computer Vision
+#### 2. Credit Card Fraud Detection
 
-* Face Detection & Recognition
-* PPE Detection System
-* Hand Gesture Volume Controller
-* Image Classification using CNN
+- Developed machine learning models to identify fraudulent financial transactions.
+- Explored imbalanced dataset handling and undersampling techniques.
+- Compared Logistic Regression and Random Forest classifiers.
+- Evaluated models using precision, recall, F1-score, and accuracy.
+- Achieved 94% accuracy and 93.5% F1-score with Random Forest.
 
-### 🌐 IoT & Embedded Systems
+**Technologies:** `Python` `Pandas` `NumPy` `Scikit-Learn`
 
-* Orbit-32 IoT Lab
-* Arduino Sensor Projects
-* Smart Embedded Applications
+#### 3. Tomato Disease Classification
 
-### 🌐 Web Development
+- Developed a deep learning-based image classification system for identifying tomato plant diseases.
+- Implemented a CNN-based classification model using PyTorch.
+- Worked with a 10-class image classification dataset.
+- Evaluated performance using precision, recall, and F1-score.
+- Achieved 89.8% F1-score during cross-validation.
 
-#### 🍔 Burger King E-Commerce Platform
-- Built a full-stack e-commerce platform using Django
-- Product catalog and menu management
-- Shopping cart and order processing
-- User authentication and account management
-- Responsive web interface
-
-#### 🔧 Prefix
-- Web application developed using Django
-- Focused on scalable backend architecture
-- Database-driven workflows and user management
-
-#### 🚀 LeadForge CRM (Currently Building)
-- Customer Relationship Management (CRM) platform
-- Lead tracking and pipeline management
-- Contact and company management
-- Sales workflow automation
-- Analytics and reporting dashboard
-- Built with Django and modern web technologies
+**Technologies:** `Python` `PyTorch` `CNN` `Deep Learning`
 
 ---
 
-## 🏆 Achievements
+### 🧠 Generative AI & Agentic Systems
 
-🏅 Research Paper Presenter — NCRTST'25
+#### 4. InsightIQ — AI-Powered CSV Analytics
 
-🏅 IEEE Peer Reviewer — GCON'26 (IIT Guwahati)
+- Built an AI-powered application for interactive CSV analysis.
+- Integrated LLM-based natural-language data querying.
+- Used LangGraph to orchestrate analytical workflows.
+- Developed an interactive Streamlit interface.
+- Deployed the application for public access.
 
-🏅 NPTEL Certified in Internet of Things (IIT Kharagpur)
+**Technologies:** `Python` `LangGraph` `LLMs` `Streamlit` `Data Analytics`
 
-🏅 ACM Student Chapter Member
+#### 5. DocuMind — RAG-Based PDF Question Answering
 
-🏅 Hacktoberfest Contributor
+- Developed a document question-answering system using Retrieval-Augmented Generation.
+- Implemented PDF ingestion, document processing, and chunking.
+- Integrated embedding generation and Qdrant vector storage.
+- Used LangGraph for conversational workflow management.
+- Explored multimodal document retrieval and contextual question answering.
 
-🏅 GSSoC '25 Contributor
+**Technologies:** `Python` `LangChain` `LangGraph` `Qdrant` `Gemini` `RAG`
 
-🏅 OSCI '25 Contributor
+#### 6. Task-Pilot — AI-Powered Task Management
 
-🏅 GitHub Pull Shark Achievement
+- Built an AI-assisted task management application.
+- Integrated LLM-powered agent workflows using LangChain.
+- Used SQLite for persistent task storage.
+- Developed an interactive Streamlit application.
+- Deployed the application using Render.
+
+**Technologies:** `Python` `LangChain` `LLMs` `SQLite` `Streamlit`
+
+#### 7. MistralMind — AI Conversational Application
+
+- Developed an AI-powered conversational application.
+- Integrated locally running Mistral models using Ollama.
+- Built backend services using FastAPI.
+- Explored local LLM inference and conversational application development.
+
+**Technologies:** `Python` `FastAPI` `Ollama` `Mistral`
+
+---
+
+### ☁️ Backend, Cloud & API Engineering
+
+#### 8. Job Tracker — REST API Backend
+
+- Developing a backend system for job application management.
+- Designed RESTful APIs using FastAPI.
+- Integrated PostgreSQL for persistent data storage.
+- Used Docker and Docker Compose for containerized development.
+- Focused on modular backend architecture, API design, and database integration.
+
+**Technologies:** `Python` `FastAPI` `PostgreSQL` `Docker` `Docker Compose`
+
+---
+
+### 👁️ Computer Vision & Intelligent Applications
+
+#### 9. AirVolume — Hand Gesture-Based Laptop Volume Controller
+
+- Developed a real-time hand gesture recognition application to control laptop audio volume.
+- Used computer vision and hand tracking to detect hand movements.
+- Mapped gesture distances to system volume levels.
+- Enabled touch-free volume control through webcam input.
+
+**Technologies:** `Python` `OpenCV` `Computer Vision` `Hand Tracking`
+
+---
+
+## 🏆 Achievements & Recognition
+
+- 🏅 Research Paper Presenter — NCRTST'25
+- 🏅 IEEE Peer Reviewer — GCON'26, IIT Guwahati
+- 🏅 SIH Internal Hackathon 2025 Winner
+- 🏅 GCI World 2026 — Data Science & AI Scholar
+- 🏅 IBM Quantum Global Summer School 2026
+- 🏅 IQM Summer School
+- 🏅 Cohere Labs Open Science Program
+- 🏅 NPTEL Certified in Internet of Things — IIT Kharagpur
+- 🏅 GSSoC '25 Contributor
+- 🏅 Hacktoberfest Contributor
+- 🏅 OSCI '25 Contributor
+- 🏅 GitHub Pull Shark Achievement
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages
+### Programming Languages
 
-Python • Java • JavaScript • Bash • HTML • CSS
+`Python` `Java` `SQL` `JavaScript` `Bash` `HTML` `CSS`
 
-### AI & Data Science
+### Machine Learning & AI
 
-Scikit-Learn • Pandas • NumPy • TensorFlow • PyTorch • OpenCV
+`Scikit-Learn` `PyTorch` `Pandas` `NumPy` `XGBoost` `Prophet`
+
+### Generative AI & Agentic Systems
+
+`LangChain` `LangGraph` `RAG` `Qdrant` `Ollama` `LLMs` `Gemini`
+
+### MLOps & Experiment Tracking
+
+`DVC` `MLflow` `DVCLive` `Git` `GitHub Actions`
+
+### Cloud & DevOps
+
+`AWS` `Docker` `Docker Compose` `Linux`
+
+### Backend & Databases
+
+`FastAPI` `Django` `PostgreSQL` `MySQL` `SQLite` `REST APIs`
 
 ### Quantum Computing
 
-Qiskit • Quantum Circuits • Quantum Algorithms
-
-### Development and Databases
-
-Git • GitHub • Linux • Django • MySql • FastAPI
+`Qiskit` `Quantum Circuits` `Quantum Algorithms`
 
 ---
 
-## 🎯 Looking For
+## 🎯 Current Focus
 
-* AI/ML Internships
-* Data Science Opportunities
-* Quantum Computing Research Roles
-* Open Source Collaborations
-* Deep-Tech Projects
+- Building production-oriented Machine Learning systems.
+- Strengthening MLOps workflows and model lifecycle management.
+- Exploring AWS and cloud-native deployment.
+- Developing scalable AI applications and REST APIs.
+- Exploring advanced RAG and agentic AI architectures.
+- Improving software engineering fundamentals and system design.
 
 ---
 
@@ -222,47 +261,53 @@ When I'm not coding, you'll probably find me:
 
 📚 Reading about emerging technologies
 
-🔬 Working on research ideas
+🔬 Exploring research ideas
 
 ---
-## 📊 GitHub Stats
- 
+
+## 📊 GitHub Statistics
+
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=shirshanag&show_icons=true&theme=tokyonight&hide_border=true" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shirshanag&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
+
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=shirshanag&theme=tokyonight&hide_border=true" />
 </p>
 
- 
+---
+
 ## 📌 Profile Stats
- 
+
 <p align="center">
   <img src="https://img.shields.io/github/followers/shirshanag?style=for-the-badge&color=blueviolet&logo=github&label=Followers" />
   <img src="https://img.shields.io/github/stars/shirshanag?style=for-the-badge&color=yellow&logo=github&label=Total+Stars" />
   <img src="https://komarev.com/ghpvc/?username=shirshanag&color=blueviolet&style=for-the-badge&label=Profile+Views" />
 </p>
 
- 
+---
+
 ## 📈 Contribution Activity
- 
+
 [![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=shirshanag&theme=tokyo-night&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+---
 
 ## 💡 Motto
 
-> "Whether it's a football match, a machine learning model, or a quantum circuit — continuous improvement wins championships."
+> "Great systems aren't just built to work. They're built to scale, adapt, and evolve."
 
 ---
 
 ## 🔗 Connect With Me
 
-* GitHub: github.com/shirshanag
-* LinkedIn: linkedin.com/in/shirsha-nag-b4aa87219
-* Email: [15shirsha@gmail.com](mailto:15shirsha@gmail.com)
+- GitHub: [github.com/shirshanag](https://github.com/shirshanag)
+- LinkedIn: [linkedin.com/in/shirsha-nag-b4aa87219](https://linkedin.com/in/shirsha-nag-b4aa87219)
+- Email: [15shirsha@gmail.com](mailto:15shirsha@gmail.com)
 
 ---
 
-### ⚽ + ⚛️ + 🤖 = Shirsha Nag
+### ⚽ + 🤖 + ☁️ = Shirsha Nag
 
-Building intelligent systems today while exploring the technologies of tomorrow.
+Building intelligent systems, engineering scalable AI solutions, and exploring the future of cloud-powered technology.
